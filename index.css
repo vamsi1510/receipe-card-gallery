@@ -3,7 +3,8 @@
       transition: 0.3s;
     }
 
-.card-img-top{
-    width: auto;
-    height: auto;
-}
+    .card-img-top {
+      height: 250px;        
+      object-fit: cover;   
+      width: 100%;          
+    }
